@@ -1,4 +1,4 @@
-O projektu : Projekat predstavlja web API koji bi sluzio Blog aplikaciji. Za koriscenje aplikacije je neophodno da je korisnik ulogovan. 
+O projektu : Projekat predstavlja web API koji bi sluzio Blog aplikaciji. Pokrivene su najbitnije funkcionalnosti koje blog treba da ima. Za koriscenje aplikacije je neophodno da je korisnik ulogovan.
 
 Solution je razdvojen u posebne celine : Domain, DataAccess, Application, Implementation i API.
 
