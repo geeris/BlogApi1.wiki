@@ -15,6 +15,8 @@ username:admin, password:Sifra1! koji moze izvrsiti sve slucajeve koriscenja
 username:mark86, password:Sifra1! - korisnik sa dosta vise privilegija
 username:elenore86, password:Sifra1 kojoj su dostupni kreiranje/izmena/brisanje naloga i prikaz svih blogova/jednog bloga
 
+ConnectionString se moze izmeniti kroz BlogContext.cs
+
 
 
 
